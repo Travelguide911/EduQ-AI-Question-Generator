@@ -1,0 +1,7 @@
+{
+  "name": "EduQ AI Question Generator",
+  "description": "A micro-SaaS for educators, enabling quick creation of custom quizzes and lesson summaries from text. This MVP demonstrates the core user flow for quiz generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
